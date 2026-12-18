@@ -43,3 +43,22 @@
 @media(max-width:900px){.rt-overview{gap:26px;grid-template-columns:1fr 1fr}.rt-story>p{font-size:14px}.rt-brand{gap:12px}.rt-brand>span{font-size:10px}.rt-brand img{width:115px;height:67px}.rt-mini-nav>span{display:none}.rt-mini-hero{min-height:270px}.rt-film-feature{gap:20px}.rt-film-copy h4{font-size:25px}}
 @media(max-width:650px){.rt-overview{grid-template-columns:1fr;gap:25px}.rt-brand{margin-bottom:20px}.rt-story h4{font-size:33px}.rt-story>p{font-size:14px}.rt-deliverables span{font-size:11px}.rt-actions .button{font-size:13px}.rt-mini-hero{min-height:250px}.rt-mini-hero strong{font-size:32px}.rt-mini-hero>div{padding:22px}.rt-mini-nav>span{display:block;font-size:8px}.rt-mini-search{font-size:9px}.rt-film-feature{grid-template-columns:1fr;padding:15px;gap:18px;border-radius:16px}.rt-film-copy{padding:3px 6px 9px}.rt-film-copy h4{font-size:25px}.rt-film-copy h4 br{display:none}.rt-film-copy>p:not(.eyebrow){font-size:13px}.rt-preview-foot{font-size:10px}.client-group a[href="#rt"] img{width:67px;height:43px}}
 @media(prefers-reduced-motion:reduce){.rt-site-preview{transition:none}.rt-site-preview:hover{transform:none}}
+
+
+/* Small thumbnails render independently of the video downloads. */
+.rt-series{margin-top:42px;content-visibility:auto;contain-intrinsic-size:auto 700px}
+.rt-series-heading{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:24px}
+.rt-series-heading .eyebrow{font-size:12px;margin-bottom:9px}
+.rt-series-heading h4{font-size:28px;line-height:1.5;margin:0}
+.rt-series-heading>p{font-size:13px;color:var(--muted);margin:0 0 4px}
+.rt-series-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.rt-series-grid .film-card{min-width:0}
+.rt-series-grid .film-thumb{display:block;width:100%;aspect-ratio:16/9;border-radius:12px;overflow:hidden}
+.rt-series-grid .film-thumb>img{width:100%;height:100%;object-fit:cover}
+.rt-series-grid .play-round{width:44px;height:44px}
+.rt-series-grid .film-info{padding:14px 2px 0}
+.rt-series-grid h5{font-size:19px;line-height:1.5;margin:0 0 7px}
+.rt-series-grid .film-info p{font-size:13px;line-height:1.9;margin:0;color:var(--muted)}
+.clients.is-offscreen .client-names{animation-play-state:paused}
+@media(max-width:900px){.rt-series-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:650px){.rt-series{margin-top:30px;contain-intrinsic-size:auto 1450px}.rt-series-heading{display:block}.rt-series-heading h4{font-size:24px}.rt-series-heading>p{font-size:12px;margin-top:10px}.rt-series-grid{grid-template-columns:1fr;gap:24px}.rt-series-grid h5{font-size:19px}}
