@@ -55,7 +55,7 @@
 .rt-series-grid .film-card{min-width:0}
 .rt-series-grid .film-thumb{display:block;width:100%;aspect-ratio:16/9;border-radius:12px;overflow:hidden}
 .rt-series-grid .film-thumb>img{width:100%;height:100%;object-fit:cover}
-.rt-series-grid .play-round{width:44px;height:44px}
+.rt-series-grid .play-round{width:44px;height:44px;opacity:1;transform:translate(-50%,-50%)}
 .rt-series-grid .film-info{padding:14px 2px 0}
 .rt-series-grid h5{font-size:19px;line-height:1.5;margin:0 0 7px}
 .rt-series-grid .film-info p{font-size:13px;line-height:1.9;margin:0;color:var(--muted)}
